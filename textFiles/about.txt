@@ -1,0 +1,11 @@
+Bulls and Cows is a classic logical guessing game that develops analytical
+thinking and deduction skills.
+
+In this game, the computer generates a secret number consisting of unique
+digits, and the player attempts to guess it in as few attempts as possible.
+After each attempt, the player receives feedback in the form of "bulls"
+and "cows", which helps narrow down the correct answer.
+
+This implementation combines a graphical user interface written in Python
+with game logic implemented in C++, demonstrating a modular design and
+interoperability between programming languages.

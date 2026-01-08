@@ -1,0 +1,13 @@
+Game Rules – Bulls and Cows:
+
+1. The computer generates a secret 4-digit number.
+2. All digits in the number are unique.
+3. The number does not start with zero.
+4. The player enters a 4-digit guess.
+5. After each attempt, the result is shown as:
+   - Bulls (A): correct digits in the correct positions.
+   - Cows (B): correct digits in incorrect positions.
+6. The game ends when the player gets 4A0B.
+7. Invalid input is not counted as an attempt.
+
+The goal of the game is to guess the secret number in the minimum number of attempts.
